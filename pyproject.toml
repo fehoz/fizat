@@ -1,0 +1,4 @@
+[project]
+name = "fizat"
+version = "0.1.0"
+description = "fizat: compact text utility for ws normalize (python)"
